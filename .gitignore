@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>أبو إبراهيم - العلاج الشرعي بالقرآن الكريم</title>
+<style>
+  body {
+    margin: 0;
+    font-family: "Arial", sans-serif;
+    background-color: #1a1a1a;
+    color: #f0f0f0;
+    line-height: 1.6;
+    overflow-x: hidden;
+    position: relative;
+  }
+  .floating-symbol {
+    position: absolute;
+    color: rgba(212, 175, 55, 0.15);
+    font-size: 2em;
+    animation: float 20s linear infinite;
+    pointer-events: none;
+  }
+  @keyframes float {
+    0% { transform: translateY(100vh) rotate(0deg); }
+    100% { transform: translateY(-100vh) rotate(360deg); }
+  }
+  a { color: #d4af37; text-decoration: none; }
+  header {
+    background-color: #111;
+    padding: 20px;
+    text-align: center;
+    border-bottom: 3px solid #d4af37;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+  }
+  header h1 { margin: 0; font-size: 2em; color: #d4af37; }
+  nav { margin-top: 10px; }
+  nav a {
+    margin: 0 10px;
+    font-weight: bold;
+    transition: 0.3s;
+  }
+  nav a:hover { color: #fff; transform: scale(1.1); }
+  section { padding: 40px 20px; max-width: 900px; margin: auto; }
+  h2 { color: #d4af37; margin-bottom: 20px; text-align: center; }
+  .services, .articles { display: grid; grid-template-columns: 1fr; gap: 20px; }
+  .card {
+    background-color: #222;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.5);
+    transition: 0.3s;
+  }
+  .card:hover { transform: translateY(-5px); box-shadow: 0 6px 15px rgba(0,0,0,0.7); }
+  .btn {
+    display: inline-block;
+    padding: 12px 25px;
+    background: linear-gradient(45deg, #d4af37, #bfa135);
+    color: #111;
+    border-radius: 10px;
+    font-weight: bold;
+    transition: 0.3s;
+  }
+  .btn:hover { background: linear-gradient(45deg, #bfa135, #d4af37); transform: scale(1.05); }
+  form input, form textarea {
+    width: 100%;
+    padding: 12px;
+    margin: 8px 0;
+    border-radius: 8px;
+    border: none;
+    outline: none;
+  }
+  form textarea { height: 120px; resize: none; }
+  footer { text-align: center; padding: 20px; border-top: 3px solid #d4af37; margin-top: 40px; }
+  @media (min-width: 600px) { .services, .articles { grid-template-columns: 1fr 1fr; } }
+  @media (min-width: 900px) { .services, .articles { grid-template-columns: 1fr 1fr 1fr; } }
+</style>
+</head>
+<body>
+
+<!-- الرموز المتحركة -->
+<div class="floating-symbol" style="left:10%; font-size:3em;">☪</div>
+<div class="floating-symbol" style="left:50%; font-size:2em; animation-duration:25s;">✦</div>
+<div class="floating-symbol" style="left:80%; font-size:2.5em; animation-duration:30s;">🕋</div>
+<div class="floating-symbol" style="left:30%; font-size:2em; animation-duration:22s;">☪</div>
+<div class="floating-symbol" style="left:70%; font-size:3em; animation-duration:28s;">✦</div>
+
+<header>
+  <h1>أبو إبراهيم</h1>
+  <p>العلاج الشرعي بالقرآن الكريم</p>
+  <nav>
+    <a href="#home">الرئيسية</a>
+    <a href="#services">الخدمات</a>
+    <a href="#about">من نحن</a>
+    <a href="#contact">تواصل معنا</a>
+    <a href="#articles">المقالات</a>
+  </nav>
+</header>
+
+<section id="home">
+  <h2>مرحبًا بكم في أبو إبراهيم</h2>
+  <p>نقدم العلاج الشرعي بالقرآن الكريم بأسلوب روحاني آمن وفعال، لمساعدتكم على التخلص من الأذى والضيق النفسي والروحي مع احترام خصوصيتكم.</p>
+  <div style="text-align:center; margin-top:20px;">
+    <a href="#contact" class="btn">اطلب العلاج الآن</a>
+  </div>
+</section>
+
+<section id="services">
+  <h2>خدماتنا</h2>
+  <div class="services">
+    <div class="card"><h3>علاج العين والحسد</h3><p>التخلص من تأثير الحسد والعين بطريقة شرعية وآمنة.</p></div>
+    <div class="card"><h3>فك السحر والمس</h3><p>إزالة الأعمال السحرية والروحية التي تؤذي الإنسان أو المكان.</p></div>
+    <div class="card"><h3>الرقية الشرعية</h3><p>جلسات قراءة القرآن لتقوية الحماية الروحية والهدوء النفسي.</p></div>
+    <div class="card"><h3>استشارات روحانية</h3><p>تقديم النصائح والإرشادات الروحانية للحياة اليومية.</p></div>
+  </div>
+</section>
+
+<section id="about">
+  <h2>من نحن</h2>
+  <p>موقع أبو إبراهيم متخصص في العلاج الشرعي بالقرآن الكريم، ويسعى لمساعدة الأفراد على التغلب على المشاكل الروحية والنفسية بأسلوب شرعي وآمن مع الحفاظ على سرية العميل.</p>
+</section>
+
+<section id="contact">
+  <h2>تواصل معنا</h2>
+  <p>للطلب أو الاستفسار، يرجى التواصل عبر البريد الإلكتروني: <a href="mailto:abouibrahim.healing@gmail.com">abouibrahim.healing@gmail.com</a></p>
+  <form>
+    <input type="text" placeholder="الاسم" required>
+    <input type="email" placeholder="البريد الإلكتروني" required>
+    <textarea placeholder="رسالتك" required></textarea>
+    <button type="submit" class="btn">أرسل رسالتك</button>
+  </form>
+</section>
+
+<section id="articles">
+  <h2>مقالات روحانية</h2>
+  <div class="articles">
+    <div class="card"><h3>الوقاية من الحسد والعين</h3><p>طرق شرعية لحماية نفسك وأسرتك من تأثير الحسد والعين.</p></div>
+    <div class="card"><h3>قراءة القرآن للراحة النفسية</h3><p>كيفية استخدام القرآن لتخفيف التوتر والضيق النفسي.</p></div>
+    <div class="card"><h3>علامات السحر وكيفية التعامل معها</h3><p>دليل للتعرف على الأضرار الروحية وطرق علاجها الشرعية.</p></div>
+  </div>
+</section>
+
+<footer>
+  <p>© 2025 أبو إبراهيم - جميع الحقوق محفوظة</p>
+</footer>
+
+</body>
+</html>
